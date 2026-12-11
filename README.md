@@ -25,7 +25,7 @@ console.log(r.batched ? "one all-or-nothing Batch" : "separate payments", r.hash
 
 ## How it's been tested
 
-`npm test`: this add-on's own attack round (a copy of the 2026 Batch amendment bug and a supply-chain check on the xrpl library). The full suite adds rounding attacks, partial payments, token look-alikes and random-input stress tests.
+`npm test`: **6 attacks, all blocked**, and 4 honest checks: a copy of the 2026 Batch amendment bug, a supply-chain check on the xrpl library, and double-payment attempts through the fallback path (an error that sounds final but isn't, a partly applied Batch). The full suite adds rounding attacks, partial payments, token look-alikes and random-input stress tests.
 
 ## Where this can go next
 
@@ -36,7 +36,7 @@ console.log(r.batched ? "one all-or-nothing Batch" : "separate payments", r.hash
 
 ## Part of XRPL Building Blocks
 
-This add-on is one piece of [XRPL Building Blocks](https://github.com/Ledger-building-blocks/xrpl-building-blocks), open tools for putting real-world money flows on the XRP Ledger so anyone can follow a dollar. That repository has every add-on together, the full attack suite (638 attacks, all blocked), a Testnet runner and the threat model. The watchdog that reads the ledger for warning signs is [Ledger Watch](https://github.com/Ledger-watch/ledger-watch).
+This add-on is one piece of [XRPL Building Blocks](https://github.com/Ledger-building-blocks/xrpl-building-blocks), open tools for putting real-world money flows on the XRP Ledger so anyone can follow a dollar. That repository has every add-on together, the full attack suite (641 attacks, all blocked), a Testnet runner and the threat model. The watchdog that reads the ledger for warning signs is [Ledger Watch](https://github.com/Ledger-watch/ledger-watch).
 
 **Status:** this is the core, not the finished building. It's tested hard but not yet audited by an outside firm. Use it on Testnet first. Ideas, issues and forks are welcome.
 
