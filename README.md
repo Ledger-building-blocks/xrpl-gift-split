@@ -11,7 +11,7 @@ When a gift is divided (say most to programs, some to a reserve, some to running
 | File | What it does |
 |---|---|
 | `blocks/atomic-split.js` | Settles a gift and its split as one all-or-nothing Batch, confirming every inner payment on the ledger. A co-signer checks exactly what it's signing first: no extra payouts, partial-payment tricks, wrong assets or other accounts riding along. Rounding can only ever favour the main share. |
-| `blocks/dex-convert.js` | A giver pays XRP; the organization receives a stablecoin in the same payment, with an order-book quote. |
+| `blocks/dex-convert.js` | A giver pays XRP; the organization receives a stablecoin in the same payment. The most the giver can pay must sit within a small margin of a live order-book price (`costFor`), so nobody trading just ahead of them can skim the difference. |
 
 ## Quick start
 
@@ -36,7 +36,7 @@ console.log(r.batched ? "one all-or-nothing Batch" : "separate payments", r.hash
 
 ## Part of XRPL Building Blocks
 
-This add-on is one piece of [XRPL Building Blocks](https://github.com/Ledger-building-blocks/xrpl-building-blocks), open tools for putting real-world money flows on the XRP Ledger so anyone can follow a dollar. That repository has every add-on together, the full attack suite (645 attacks, all blocked), a Testnet runner and the threat model. The watchdog that reads the ledger for warning signs is [Ledger Watch](https://github.com/Ledger-watch/ledger-watch).
+This add-on is one piece of [XRPL Building Blocks](https://github.com/Ledger-building-blocks/xrpl-building-blocks), open tools for putting real-world money flows on the XRP Ledger so anyone can follow a dollar. That repository has every add-on together, the full attack suite (653 attacks, all blocked), a Testnet runner and the threat model. The watchdog that reads the ledger for warning signs is [Ledger Watch](https://github.com/Ledger-watch/ledger-watch).
 
 **Status:** this is the core, not the finished building. It's tested hard but not yet audited by an outside firm. Use it on Testnet first. Ideas, issues and forks are welcome.
 
