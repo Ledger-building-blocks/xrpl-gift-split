@@ -1,11 +1,12 @@
 {
   "name": "xrpl-gift-split",
   "version": "0.1.0",
-  "description": "",
+  "description": "A gift and its whole split settle together on the XRP Ledger, or not at all. Testnet only, not audited.",
+  "homepage": "https://github.com/Ledger-building-blocks/xrpl-gift-split#readme",
   "type": "module",
   "license": "Apache-2.0",
   "scripts": {
-    "test": "node test/boundaries.test.js && node test/attacks37.test.js && node test/attacks66.test.js && node test/attacks76.test.js && node test/attacks79-split.test.js && node test/attacks80-split.test.js"
+    "test": "node scripts/run-tests.mjs"
   },
   "dependencies": {
     "xrpl": "5.4.0"
