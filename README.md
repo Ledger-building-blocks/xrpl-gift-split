@@ -29,7 +29,7 @@ console.log(r.batched ? "one all-or-nothing Batch" : "separate payments", r.hash
 
 ## How it's been tested
 
-`npm test`: **17 attacks, all blocked**, and 8 honest checks: a copy of the 2026 Batch amendment bug, a supply-chain check on the xrpl library, and double-payment attempts through the fallback path (an error that sounds final but isn't, a partly applied Batch). The full suite adds rounding attacks, partial payments, token look-alikes and random-input stress tests.
+`npm test`: **140 attacks, all blocked**, and 22 honest checks: a copy of the 2026 Batch amendment bug, a supply-chain check on the xrpl library, and double-payment attempts through the fallback path (an error that sounds final but isn't, a partly applied Batch). The full suite adds rounding attacks, partial payments, token look-alikes and random-input stress tests.
 
 ## Where this can go next
 
