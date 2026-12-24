@@ -2,6 +2,8 @@
 
 [![tests](https://github.com/Ledger-building-blocks/xrpl-gift-split/actions/workflows/test.yml/badge.svg)](https://github.com/Ledger-building-blocks/xrpl-gift-split/actions/workflows/test.yml)
 
+> **Status: Testnet only. Not audited.** These blocks have been attacked on purpose, many times, and every hole found was fixed and written up in the changelog. That is not a security audit, and no outside auditor has reviewed this code yet. Don't put real money through it.
+
 A gift and its whole split land together or not at all.
 
 ## Why this exists
